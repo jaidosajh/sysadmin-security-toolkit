@@ -82,3 +82,7 @@ See [ROADMAP](docs/ROADMAP.md) for planned improvements.
 **Jai Dosajh** · Cybersecurity Analyst / Systems Administrator · [GitHub](https://github.com/jaidosajh)
 
 Licensed under MIT. These tools are educational references without warranty.
+
+## Additional maintenance module
+
+See [tls monitor](docs/tls-monitor.md) for scope, usage and validation limitations.
