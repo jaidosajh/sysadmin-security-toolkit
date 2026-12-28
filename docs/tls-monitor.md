@@ -1,0 +1,2 @@
+# TLS certificate monitoring
+Run `python scripts/python/tls_monitor.py HOST --warning-days 30` only against an authorized endpoint. The connection validates the certificate chain and hostname with system trust. Exit 0 means healthy, 1 means expiry warning, 2 means connection or verification error (including expired certificates rejected by TLS). Tests use synthetic expiry values, not live endpoints. This checks one endpoint, not a comprehensive TLS configuration audit.
